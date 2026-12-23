@@ -8,6 +8,8 @@
     body { font-family: sans-serif; background: #0f3d2e; color: #f4f7f5; margin: 0; padding: 24px; text-align: center; }
     .card { max-width: 600px; margin: 40px auto; background: #17523f; padding: 28px; border-radius: 14px; }
     a.btn { display: inline-block; margin-top: 16px; padding: 12px 22px; background: #e6b84c; color: #0f3d2e; text-decoration: none; font-weight: bold; border-radius: 8px; }
+    .social { margin-top: 20px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .social a { color: #f4f7f5; border: 1px solid rgba(255,255,255,0.35); padding: 8px 14px; border-radius: 8px; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -18,10 +20,13 @@
     <a class="btn" href="https://raw.githubusercontent.com/abuumer127-ui/-/main/abu-umer-qist-112.pdf" target="_blank" rel="noopener">
       PDF کھولیں یا ڈاؤن لوڈ کریں
     </a>
+    <div class="social">
+      <a href="https://www.facebook.com/share/1FycMybFkf/" target="_blank" rel="noopener">فیس بُک</a>
+      <a href="https://chat.whatsapp.com/HPYdL1kSdSh7IZ5sV31JPC?s=cl&p=a&iam=2" target="_blank" rel="noopener">واٹس ایپ گروپ</a>
+    </div>
   </div>
 </body>
 </html>
-
 
 
 
