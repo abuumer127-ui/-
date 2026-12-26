@@ -4,6 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ہم ہیں قرآن و احادیث والے — اومیگاہ پریمیم</title>
+
+  <!-- Open Graph / Facebook / WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abuuumer127-ui.github.io/-/">
+  <meta property="og:title" content="ہم ہیں قرآن و احادیث والے — اومیگاہ پریمیم">
+  <meta property="og:description" content="قسط نمبر 60: گناہ کے بعد اللہ کی معافی (سورۃ البقرہ - آیت 52) | ترتیب و تحقیق: ابو عمر محمد خالد">
+  <meta property="og:image" content="https://abuuumer127-ui.github.io/-/logo.png">
+  <meta property="og:image:alt" content="ہم ہیں قرآن و احادیث والے لوگو">
+
+  <!-- Twitter / X Preview -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ہم ہیں قرآن و احادیث والے — اومیگاہ پریمیم">
+  <meta name="twitter:description" content="قسط نمبر 60: گناہ کے بعد اللہ کی معافی (سورۃ البقرہ - آیت 52) | ترتیب و تحقیق: ابو عمر محمد خالد">
+  <meta name="twitter:image" content="https://abuuumer127-ui.github.io/-/logo.png">
+
   <style>
     body { font-family: sans-serif; background: #0f3d2e; color: #f4f7f5; margin: 0; padding: 24px; text-align: center; }
     .card { max-width: 600px; margin: 40px auto; background: #17523f; padding: 28px; border-radius: 14px; }
@@ -15,14 +30,14 @@
 <body>
   <div class="card">
     <h1>ہم ہیں قرآن و احادیث والے</h1>
-    <p>اومیگاہ پریمیم — قسط نمبر 60: گناہ کے بعد اللہ کی معافی (سورۃ البقرہ — آیت 52)</p>
+    <p>اومیگاہ پریمیم — قسط نمبر 60: گناہ کے بعد اللہ کی معافی (سورۃ البقرہ - آیت 52)</p>
     <p>ترتیب و تحقیق: ابو عمر محمد خالد</p>
-    <a class="btn" href="https://raw.githubusercontent.com/abuumer127-ui/-/main/abu-umer-qist-112.pdf" target="_blank" rel="noopener">
+    <a class="btn" href="https://raw.githubusercontent.com/abuuumer127-ui/-/main/abu-umer-qist-112.pdf" target="_blank" rel="noopener">
       PDF کھولیں یا ڈاؤن لوڈ کریں
     </a>
     <div class="social">
-      <a href="https://www.facebook.com/share/1FycMybFkf/" target="_blank" rel="noopener">فیس بُک</a>
-      <a href="https://chat.whatsapp.com/HPYdL1kSdSh7IZ5sV31JPC?s=cl&p=a&iam=2" target="_blank" rel="noopener">واٹس ایپ گروپ</a>
+      <a href="https://www.facebook.com/share/1FycMybFKf/" target="_blank" rel="noopener">فیس بک</a>
+      <a href="https://chat.whatsapp.com/HPYdL1k5dSh7IZ5sV31JPC?s=c1&p=a&iam=2" target="_blank" rel="noopener">واٹس ایپ گروپ</a>
     </div>
   </div>
 </body>
